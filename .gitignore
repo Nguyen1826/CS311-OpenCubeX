@@ -1,0 +1,69 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+.env.*
+.env_*
+!.env.example
+!.env_example
+*.pem
+*.key
+.ssh/
+
+# Runtime security journal (may contain private task information)
+audit_log.jsonl
+
+# Local agent checkpoints and repository memory
+.agent_memory/
+
+# Cached external target repositories for evaluation (fetched on demand)
+.target_cache/
+backend/.target_cache/
+
+# Generated evaluation reports (curated evidence belongs in docs/)
+/backend/evals/reports/
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
+node_modules/
+
+# Runtime SQLite & CI memory storage
+backend/data/
+
+# Run traces (keep curated samples only)
+traces/*
+!traces/samples/
+
+# Unfiltered private trace data
+.agent_traces/
+
+# Local worktrees, private demo state and verification runs
+/.runtime/
+.bridge-audit.jsonl
